@@ -15,7 +15,10 @@ The standard capture selects the car by its zero-based catalogue ID. For normal 
 
 ### Shared model resources
 
-In the supported US data, catalogue IDs 106–108 and 117–120 have different TYPE codes and specifications, but their corresponding body and wheel resources are identical. The original garage's documented model-selection path forwards the selected catalogue ID to the resource lookup. The port therefore displays the same body for these records; the original dealer views of GZ20TT (107) and S141V (108) show the same general GTO-shaped body. The other shared-resource records have not yet each been compared with an original-game view. Car 123 shares their texture resources but has different body and wheel geometry.
+**Intended-model status: not implemented (inferred)** for IDs 106–108, 117–120 and 123. The records and substitute assets exist, so this label describes the apparent absence of a matching vehicle model; it does not prove that the cars are inaccessible or establish why the assets are shared. ID 123 has different geometry and still needs an original-game visual comparison.
+
+
+In the supported US data, catalogue IDs 106–108 and 117–120 have different TYPE codes and specifications, but their corresponding body and wheel resources are identical and use a Z15AM GTO-style placeholder. The placeholder geometry files are not byte-identical to the Z15AM car record’s own geometry file. The original garage's documented model-selection path forwards the selected catalogue ID to the resource lookup. The port therefore displays the same body for these records; the original dealer views of GZ20TT (107) and S141V (108) show the same general GTO-shaped body. The other shared-resource records have not yet each been compared with an original-game view. Car 123 shares their texture resources but has different body and wheel geometry.
 
 ## Rival images
 
