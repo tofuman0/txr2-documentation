@@ -17,8 +17,6 @@ This list covers the 140 car records in the supported US release, identified by 
 
 The original record list includes eight entries whose intended vehicle models appear not to be implemented in this release. Their substitute bodies and the limits of that conclusion are described in [vehicle image sources]({{ "/vehicle-image-sources.html#shared-model-resources" | relative_url }}). The specifications are distinct CarInfo records, even where the displayed body is shared.
 
-[Download the full factory CarInfo research table (CSV)]({{ "/data/car-info-us-v1002.csv" | relative_url }}). The table has 140 rows, including 130 torque-curve samples per car. Values preserve the decoded source units; `source_` columns retain unresolved field offsets, and byte-array fields use hexadecimal bytes.
-
 [How vehicle images were captured]({{ "/vehicle-image-sources.html" | relative_url }})
 
 <div class="car-filters" id="car-filters" role="group" aria-label="Filter cars by class" hidden>
