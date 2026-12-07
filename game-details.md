@@ -74,7 +74,7 @@ In the US Dreamcast release (T40211N V1.002), each newly created traffic car sta
 
 Flycast debugger checks observed two newly created taxis at style 0. The in-memory replay snapshot copies the traffic task and can restore its counter during the same session. The recovered normal VMU game-save path has no identified traffic-counter field.
 
-The port’s C1 Inner Free Run test followed a single taxi from style 0 through 98 and verified a primary-view draw command for the spoiler. The test establishes a natural spawn in the port. A GPU screenshot of the spoiler and a matched comparison of relocation frequency remain outstanding. [Source and verification notes](https://github.com/tofuman0/TXR2-Port/blob/b695bf6e/docs/build292-feedback.md#natural-taxi-observation-checkpoint)
+The port’s C1 Inner Free Run test followed a single taxi from style 0 through 98 and verified a primary-view draw command for the spoiler. The test establishes a natural spawn in the port. A gameplay GPU screenshot of the spoiler and a matched comparison of relocation frequency remain outstanding.
 
 ## Battle CP rewards
 
