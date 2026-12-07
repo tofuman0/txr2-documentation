@@ -15,6 +15,8 @@ help: View the port’s traffic challenge and unlock.
 
 *Representative native port model view; the encountered traffic style may differ.*
 
+The original traffic model can appear with a [rare rear spoiler]({{ "/secrets.html#rare-taxi-spoiler" | relative_url }}) after enough successful relocations.
+
 ## Challenge details
 
 | Detail | Information |
