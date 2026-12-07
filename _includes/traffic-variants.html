@@ -1,0 +1,15 @@
+{% assign styles = site.data.traffic_variants[include.model] %}
+<ul class="traffic-gallery">
+  {% for style in styles %}
+  {% assign image = "/assets/traffic-variants/traffic-" | append: include.model | append: "-style-" | append: style | append: ".png" %}
+  <li>
+    <figure>
+      <a href="{{ image | relative_url }}">
+        <img src="{{ image | relative_url }}" width="640" height="480" loading="lazy"
+             alt="{{ include.vehicle | escape }}, style {{ style }}{% if include.model == '132' and style == 98 %}, with a rear spoiler{% endif %}">
+      </a>
+      <figcaption>Style {{ style }}{% if include.model == '132' and style == 98 %} · Rear spoiler{% endif %}</figcaption>
+    </figure>
+  </li>
+  {% endfor %}
+</ul>

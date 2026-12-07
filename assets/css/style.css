@@ -36,6 +36,29 @@ body, .content, .content table, .content th, .content td, .image-placeholder spa
     outline-offset: 3px;
 }
 
+.content .traffic-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
+    gap: 14px;
+    padding: 0;
+    list-style: none;
+}
+
+.traffic-gallery figure {
+    margin: 0;
+}
+
+.traffic-gallery img {
+    display: block;
+    border: 1px solid #777;
+    border-radius: 6px;
+}
+
+.traffic-gallery figcaption {
+    margin-top: 4px;
+    text-align: center;
+}
+
 /* World 1 road map: road segments and starts remain clickable. */
 .course-map {
     display: block;

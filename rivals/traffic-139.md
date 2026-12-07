@@ -15,6 +15,12 @@ help: View the port’s traffic challenge and unlock.
 
 *Representative native port model view; the encountered traffic style may differ.*
 
+## Traffic variants
+
+These port showroom screenshots show each distinct appearance from the original US style table.
+
+{% include traffic-variants.html model="139" vehicle="NKR58R" %}
+
 ## Challenge details
 
 | Detail | Information |

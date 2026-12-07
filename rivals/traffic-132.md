@@ -17,6 +17,12 @@ help: View the port’s traffic challenge and unlock.
 
 The original traffic model can appear with a [rare rear spoiler]({{ "/secrets.html#rare-taxi-spoiler" | relative_url }}) after enough successful relocations.
 
+## Traffic variants
+
+These port showroom screenshots show each distinct appearance from the original US style table.
+
+{% include traffic-variants.html model="132" vehicle="YXS10" %}
+
 ## Challenge details
 
 | Detail | Information |
