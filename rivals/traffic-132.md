@@ -19,7 +19,7 @@ The original traffic model can appear with a [rare rear spoiler]({{ "/secrets.ht
 
 ## Traffic variants
 
-These port showroom screenshots show each distinct appearance from the original US style table.
+These native port screenshots show each distinct appearance from the original US style table at a fixed camera angle.
 
 {% include traffic-variants.html model="132" vehicle="YXS10" %}
 

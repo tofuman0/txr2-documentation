@@ -5,7 +5,7 @@
   <li>
     <figure>
       <a href="{{ image | relative_url }}">
-        <img src="{{ image | relative_url }}" width="640" height="480" loading="lazy"
+        <img src="{{ image | relative_url }}" width="1280" height="800" loading="lazy"
              alt="{{ include.vehicle | escape }}, style {{ style }}{% if include.model == '132' and style == 98 %}, with a rear spoiler{% endif %}">
       </a>
       <figcaption>Style {{ style }}{% if include.model == '132' and style == 98 %} · Rear spoiler{% endif %}</figcaption>
