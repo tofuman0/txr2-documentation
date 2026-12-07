@@ -68,6 +68,14 @@ This follows the actor update around `01D0AA` and condition calculation `021A40`
 
 </details>
 
+## Traffic appearance cycles
+
+In the US Dreamcast release (T40211N V1.002), each newly created traffic car starts at style 0. A successful relocation of that car advances its own style counter. When the counter reaches the end marker in that model’s style table, it wraps to 0. The [YXS10 taxi]({{ "/cars/132.html#rare-traffic-spoiler" | relative_url }}) has 99 style entries. Only entry 98 uses the rear spoiler.
+
+Flycast debugger checks observed two newly created taxis at style 0. The in-memory replay snapshot copies the traffic task and can restore its counter during the same session. The recovered normal VMU game-save path has no identified traffic-counter field.
+
+The port’s C1 Inner Free Run test followed a single taxi from style 0 through 98 and verified a primary-view draw command for the spoiler. The test establishes a natural spawn in the port. A GPU screenshot of the spoiler and a matched comparison of relocation frequency remain outstanding. [Source and verification notes](https://github.com/tofuman0/TXR2-Port/blob/b695bf6e/docs/build292-feedback.md#natural-taxi-observation-checkpoint)
+
 ## Battle CP rewards
 
 The supported US game's result calculation combines a rival component, a remaining-SP component and a distance component, then applies the rival's reward-type multiplier. The rival component for a win changes with encounter history: the source uses a factor of 5 for a rival not previously encountered, 4 for one encountered but not yet defeated, and 2 after a previous defeat. Individual rival pages show the resulting rival component, including that rival's reward-type multiplier.
