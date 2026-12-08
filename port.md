@@ -9,6 +9,13 @@ help: Find information about the native port.
 
 The Dreamcast is one of my favourite consoles, and Tokyo Xtreme Racer and Tokyo Xtreme Racer 2 are two of my favourite games on it. I've always been a fan of Japanese cars, and I own an AE86 myself. Over the years, I kept coming back to TXR2.
 
+## Port features
+
+- [Parking Area]({{ '/parking-area.html' | relative_url }}) — visitors, challenges, rewards and the PA shop.
+- [Achievements]({{ '/achievements.html' | relative_url }}) — progress, requirements and secret achievements.
+- [Rival Auras]({{ '/auras.html' | relative_url }}) — optional rival effects and graphics settings.
+- [Engine Swaps]({{ '/engine-swaps.html' | relative_url }}) — Daikoku workshop, donors and costs.
+
 ## Shutokou Battle Online
 
 I discovered Shutokou Battle Online (SBOL) while its service was still live, but it was only available in Japan, so I never managed to play it at the time. The idea of playing a TXR game on PC always appealed to me.
