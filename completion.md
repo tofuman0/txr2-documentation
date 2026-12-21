@@ -17,6 +17,16 @@ Start at Run 1 and finish each step before moving on. A team step includes its m
 
 **Keep Garage is essential.** After runs 1 and 2, complete the ending, save and choose Keep Garage. This restarts Quest while preserving recorded rival victories. Do not replace that save with an older one.
 
+**Where car class matters**
+
+- **Run 1 early bosses — Class C.** Use Class C for Jackknife Jones, Lethal Weapon, Super Nova, Hard Riff, Shadow Eye and Purple Comet.
+- **Run 2 early bosses — Class B.** Use Class B for Road Master, Maximizer, Speed Angel, Hot Dog and Purple Comet. Shadow Eye accepts either B or C; this route keeps B.
+- **Run 3 early bosses — Class A.** Use Class A for Lucifer, Mystic Racer, Steel Heart, Phantom Racer, Happy Pirate and White Phantom.
+- **Team battles, advanced bosses and the final boss — any class.** The C/B/A sequence does not apply to these battles.
+- **Wanderers — follow the car requirement in that step.** Some need an exact car family, some allow another car with sufficient driving classification, and others require a particular odometer or garage size. A free choice of class does not remove those conditions.
+
+**Run 1 garage plan** — Keeping the starter as your only car until Rainy Day is this route's mileage and garage plan. It is not a requirement to complete all of run 1 in Class C. Rainy Day checks exactly one owned car and at least 3,000 km on the active car. Buying and switching between cars before that point can complicate those conditions.
+
 **Boss car choices use your active car.** Class C, B and A choose different early bosses. Switch cars in the garage before heading out for the boss named in the next step. A previous encounter with an undefeated boss can override the choice. For the stage-ending pair, a loss or draw can record that encounter. Starting or cancelling a challenge has not been verified as safe.
 
 [Run 1](#run-1) · [Run 2](#run-2) · [Run 3](#run-3)
@@ -26,9 +36,11 @@ Start at Run 1 and finish each step before moving on. A team step includes its m
 
 ### 1. Start Quest with one Class C car
 
-Select a Class C starter. Keep it as your only owned car through the Rainy Day step. Do not buy the Class B car yet. Use this car for the Class C boss selections and keep building its odometer. Upgrades are allowed. This guide has not verified a minimum tuning budget.
+Select a Class C starter. Keep it as your only owned car through the Rainy Day step. Do not buy the Class B car yet. Class C is needed for the named early boss selections, not the team battles. This route keeps the starter active to build its odometer for Rainy Day. Upgrades are allowed. This guide has not verified a minimum tuning budget.
 
 ### 2. Clear [ROLLING GUY]({{ "/teams/00.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 Beat [#006 Rolling Boy No. 6]({{ "/rivals/005.html" | relative_url }}), [#005 Rolling Boy No. 5]({{ "/rivals/004.html" | relative_url }}), [#004 Rolling Boy No. 4]({{ "/rivals/003.html" | relative_url }}), [#003 Rolling Boy No. 3]({{ "/rivals/002.html" | relative_url }}), [#002 Rolling Boy No. 2]({{ "/rivals/001.html" | relative_url }}).
 
@@ -36,11 +48,15 @@ Finally, beat the leader, [#001 Rolling Boy No. 1]({{ "/rivals/000.html" | relat
 
 ### 3. Clear [LITTLE GANG]({{ "/teams/01.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 Beat [#012 Lazy Bones]({{ "/rivals/011.html" | relative_url }}), [#011 Comeback Kid]({{ "/rivals/010.html" | relative_url }}), [#010 The Snake]({{ "/rivals/009.html" | relative_url }}), [#009 Funny Bone]({{ "/rivals/008.html" | relative_url }}), [#008 Can Man]({{ "/rivals/007.html" | relative_url }}).
 
 Finally, beat the leader, [#007 Joy Rider]({{ "/rivals/006.html" | relative_url }}).
 
 ### 4. Clear [KNIFE &amp; FORKS]({{ "/teams/02.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -58,6 +74,8 @@ Finally, beat the leader, [#013 Mr. Full Course]({{ "/rivals/012.html" | relativ
 
 ### 5. Clear [SS LIMITED]({{ "/teams/03.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 Beat [#027 Quick Start]({{ "/rivals/026.html" | relative_url }}), [#026 Loco Brain]({{ "/rivals/025.html" | relative_url }}), [#025 Speed Demon]({{ "/rivals/024.html" | relative_url }}), [#024 Car Killa]({{ "/rivals/023.html" | relative_url }}) **on your first encounter with each member**. Do not lose or draw against them before you beat them for the first time this run.
@@ -74,9 +92,13 @@ Finally, beat the leader, [#020 Speed Freak]({{ "/rivals/019.html" | relative_ur
 
 ### 6. Beat [#299 Jackknife Jones]({{ "/rivals/298.html" | relative_url }})
 
+**Car class — use C for this boss selection.** Select it before heading out for the boss and keep it active through the battle. You may use other classes between these boss steps, subject to individual rival requirements.
+
 Return to the garage and make your **Class C** car active before heading out. Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 7. Clear [BLACK KNIGHTS]({{ "/teams/04.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -94,6 +116,8 @@ Finally, beat the leader, [#028 The Dragon]({{ "/rivals/027.html" | relative_url
 
 ### 8. Clear [FINE DRIVE]({{ "/teams/05.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 Beat [#042 My Way]({{ "/rivals/041.html" | relative_url }}), [#041 Newbie]({{ "/rivals/040.html" | relative_url }}), [#040 FR Freak]({{ "/rivals/039.html" | relative_url }}), [#039 2000cc]({{ "/rivals/038.html" | relative_url }}) **on your first encounter with each member**. Do not lose or draw against them before you beat them for the first time this run.
@@ -110,11 +134,15 @@ Finally, beat the leader, [#035 Mr. Control]({{ "/rivals/034.html" | relative_ur
 
 ### 9. Clear [CURVING EDGE]({{ "/teams/06.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 Beat [#048 Low Joe]({{ "/rivals/047.html" | relative_url }}), [#047 Mad Mary]({{ "/rivals/046.html" | relative_url }}), [#046 Professor Getts]({{ "/rivals/045.html" | relative_url }}), [#045 Blue Flash]({{ "/rivals/044.html" | relative_url }}), [#044 No Slip]({{ "/rivals/043.html" | relative_url }}).
 
 Finally, beat the leader, [#043 Expressway Prince]({{ "/rivals/042.html" | relative_url }}).
 
 ### 10. Clear [GALAXY RACERS]({{ "/teams/07.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 Beat [#054 Surfer Chick]({{ "/rivals/053.html" | relative_url }}), [#053 Street Bunny]({{ "/rivals/052.html" | relative_url }}), [#052 Tiger Tread]({{ "/rivals/051.html" | relative_url }}), [#051 Nasty]({{ "/rivals/050.html" | relative_url }}), [#050 Arrow]({{ "/rivals/049.html" | relative_url }}).
 
@@ -122,9 +150,13 @@ Finally, beat the leader, [#049 Nice Guy]({{ "/rivals/048.html" | relative_url }
 
 ### 11. Beat [#309 Super Nova]({{ "/rivals/308.html" | relative_url }})
 
+**Car class — use C for this boss selection.** Select it before heading out for the boss and keep it active through the battle. You may use other classes between these boss steps, subject to individual rival requirements.
+
 Return to the garage and make your **Class C** car active before heading out. Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 12. Clear [MAX RACING]({{ "/teams/08.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -142,11 +174,15 @@ Finally, beat the leader, [#055 Speed Demon]({{ "/rivals/054.html" | relative_ur
 
 ### 13. Clear [ELEGANT WILD]({{ "/teams/09.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 Beat [#068 Mellow Yellow]({{ "/rivals/067.html" | relative_url }}), [#067 Fashion Queen]({{ "/rivals/066.html" | relative_url }}), [#066 Ladies Man]({{ "/rivals/065.html" | relative_url }}), [#065 Mr. Cool]({{ "/rivals/064.html" | relative_url }}), [#064 Tune Freak]({{ "/rivals/063.html" | relative_url }}).
 
 Finally, beat the leader, [#063 Red Racer]({{ "/rivals/062.html" | relative_url }}).
 
 ### 14. Clear [DEPARTURES]({{ "/teams/10.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -164,6 +200,8 @@ Finally, beat the leader, [#069 Capt. Sam]({{ "/rivals/068.html" | relative_url 
 
 ### 15. Clear [TWISTER]({{ "/teams/11.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 Beat [#082 Down &amp; Out]({{ "/rivals/081.html" | relative_url }}), [#081 Rich Rick]({{ "/rivals/080.html" | relative_url }}), [#080 Shooting Star]({{ "/rivals/079.html" | relative_url }}), [#079 Groucho]({{ "/rivals/078.html" | relative_url }}) **on your first encounter with each member**. Do not lose or draw against them before you beat them for the first time this run.
@@ -180,17 +218,23 @@ Finally, beat the leader, [#076 The Hellion]({{ "/rivals/075.html" | relative_ur
 
 ### 16. Clear [Diamond Image]({{ "/teams/12.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 Beat [#088 Aero Angel]({{ "/rivals/087.html" | relative_url }}), [#087 Radar Racer]({{ "/rivals/086.html" | relative_url }}), [#086 Rhythm Freak]({{ "/rivals/085.html" | relative_url }}), [#085 Tornedo]({{ "/rivals/084.html" | relative_url }}), [#084 Charge Man]({{ "/rivals/083.html" | relative_url }}).
 
 Finally, beat the leader, [#083 Savage Steve]({{ "/rivals/082.html" | relative_url }}).
 
 ### 17. Clear [RHYTHM BOX]({{ "/teams/13.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 Beat [#094 The Dealer]({{ "/rivals/093.html" | relative_url }}), [#093 Pink Groove]({{ "/rivals/092.html" | relative_url }}), [#092 Night Man]({{ "/rivals/091.html" | relative_url }}), [#091 Mozart Man]({{ "/rivals/090.html" | relative_url }}), [#090 Jazzman]({{ "/rivals/089.html" | relative_url }}).
 
 Finally, beat the leader, [#089 Hip Hop Junky]({{ "/rivals/088.html" | relative_url }}).
 
 ### 18. Clear [WIND STARS]({{ "/teams/14.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -208,6 +252,8 @@ Finally, beat the leader, [#095 Requiem]({{ "/rivals/094.html" | relative_url }}
 
 ### 19. Clear [Harmonize]({{ "/teams/15.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 Beat [#109 Dreamer]({{ "/rivals/108.html" | relative_url }}), [#108 Corner Master]({{ "/rivals/107.html" | relative_url }}), [#107 Spellbinder Steve]({{ "/rivals/106.html" | relative_url }}), [#106 Aero Star]({{ "/rivals/105.html" | relative_url }}) **on your first encounter with each member**. Do not lose or draw against them before you beat them for the first time this run.
@@ -224,15 +270,21 @@ Finally, beat the leader, [#103 Diamond Dale]({{ "/rivals/102.html" | relative_u
 
 ### 20. Beat [#302 Lethal Weapon]({{ "/rivals/301.html" | relative_url }})
 
+**Car class — use C for this boss selection.** Select it before heading out for the boss and keep it active through the battle. You may use other classes between these boss steps, subject to individual rival requirements.
+
 Return to the garage and make your **Class C** car active before heading out. Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 21. Clear [Super Speed Wagon]({{ "/teams/16.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 Beat [#115 The Wiz]({{ "/rivals/114.html" | relative_url }}), [#114 Hard Shock]({{ "/rivals/113.html" | relative_url }}), [#113 Light Rider]({{ "/rivals/112.html" | relative_url }}), [#112 Bumbler]({{ "/rivals/111.html" | relative_url }}), [#111 Grip Freak]({{ "/rivals/110.html" | relative_url }}).
 
 Finally, beat the leader, [#110 Revolution]({{ "/rivals/109.html" | relative_url }}).
 
 ### 22. Clear [ANOTHER STAR]({{ "/teams/17.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -250,6 +302,8 @@ Finally, beat the leader, [#116 The Natural]({{ "/rivals/115.html" | relative_ur
 
 ### 23. Clear [R.GANGS]({{ "/teams/18.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 Beat [#129 Osaka Kid]({{ "/rivals/128.html" | relative_url }}), [#128 Rev Freak]({{ "/rivals/127.html" | relative_url }}), [#127 Lead Foot]({{ "/rivals/126.html" | relative_url }}), [#126 Hot Head]({{ "/rivals/125.html" | relative_url }}) **on your first encounter with each member**. Do not lose or draw against them before you beat them for the first time this run.
@@ -266,15 +320,21 @@ Finally, beat the leader, [#123 King James]({{ "/rivals/122.html" | relative_url
 
 ### 24. Clear [CUPID ARROWS]({{ "/teams/19.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 Beat [#135 Heartbreak Kid]({{ "/rivals/134.html" | relative_url }}), [#134 Tokyo Tami]({{ "/rivals/133.html" | relative_url }}), [#133 Marathon Mary]({{ "/rivals/132.html" | relative_url }}), [#132 Moonlight Kid]({{ "/rivals/131.html" | relative_url }}), [#131 White Rider]({{ "/rivals/130.html" | relative_url }}).
 
 Finally, beat the leader, [#130 Cool Cat]({{ "/rivals/129.html" | relative_url }}).
 
 ### 25. Beat [#312 Hard Riff]({{ "/rivals/311.html" | relative_url }})
 
+**Car class — use C for this boss selection.** Select it before heading out for the boss and keep it active through the battle. You may use other classes between these boss steps, subject to individual rival requirements.
+
 Return to the garage and make your **Class C** car active before heading out. Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 26. Clear [TOKIO JUNGLE]({{ "/teams/20.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -292,6 +352,8 @@ Finally, beat the leader, [#136 Danger Freak]({{ "/rivals/135.html" | relative_u
 
 ### 27. Clear [TR RACING]({{ "/teams/21.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 Beat [#149 Tokyo Kid]({{ "/rivals/148.html" | relative_url }}), [#148 Wipeout Williams]({{ "/rivals/147.html" | relative_url }}), [#147 Pit Master]({{ "/rivals/146.html" | relative_url }}), [#146 The Geezer]({{ "/rivals/145.html" | relative_url }}) **on your first encounter with each member**. Do not lose or draw against them before you beat them for the first time this run.
@@ -307,6 +369,8 @@ Finally, beat the leader, [#143 Dark Racer]({{ "/rivals/142.html" | relative_url
 **Save checkpoint** — After beating the special member and leader, return to the garage and save the successful result before starting the next team.
 
 ### 28. Clear [TOP LEVEL]({{ "/teams/22.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -324,6 +388,8 @@ Finally, beat the leader, [#150 Rally King]({{ "/rivals/149.html" | relative_url
 
 ### 29. Clear [FREE WAY]({{ "/teams/23.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 Beat [#165 Max Credit]({{ "/rivals/164.html" | relative_url }}), [#164 Accelerator Al]({{ "/rivals/163.html" | relative_url }}), [#163 Rocky]({{ "/rivals/162.html" | relative_url }}), [#162 Dirty Dennis]({{ "/rivals/161.html" | relative_url }}), [#161 Roadrunner]({{ "/rivals/160.html" | relative_url }}) **on your first encounter with each member**. Do not lose or draw against them before you beat them for the first time this run.
@@ -339,6 +405,8 @@ Finally, beat the leader, [#157 Master Racer]({{ "/rivals/156.html" | relative_u
 **Save checkpoint** — After beating the special member and leader, return to the garage and save the successful result before starting the next team.
 
 ### 30. Clear [RATT]({{ "/teams/24.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -356,6 +424,8 @@ Finally, beat the leader, [#166 Farm Boy]({{ "/rivals/165.html" | relative_url }
 
 ### 31. Clear [GESELLSCHAFT]({{ "/teams/25.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 First, lose or draw against [#177 Rage Racer]({{ "/rivals/176.html" | relative_url }}). Then beat them. Beat [#176 The Optimizer]({{ "/rivals/175.html" | relative_url }}) on your first encounter with each. This gives exactly one ordinary member a prior encounter.
@@ -370,6 +440,8 @@ Finally, beat the leader, [#172 Time Miser]({{ "/rivals/171.html" | relative_url
 
 ### 32. Beat [#315 Shadow Eye]({{ "/rivals/314.html" | relative_url }})
 
+**Car class — use C for this boss selection.** Select it before heading out for the boss and keep it active through the battle. You may use other classes between these boss steps, subject to individual rival requirements. Shadow Eye can be selected with either Class B or C; the class stated here follows this run’s route.
+
 Return to the garage and make your **Class C** car active before heading out. Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 33. Stay in the first stage
@@ -377,6 +449,8 @@ Return to the garage and make your **Class C** car active before heading out. Ma
 Do not fight Purple Comet yet. Complete the following early Wanderers first. For date or mileage conditions, keep making outings until the stated condition is met. Keep your sole Class C car active. Use the player-initiated classification alternative where the required challenge car differs.
 
 ### 34. Defeat [#325 Kamikazi Ken]({{ "/rivals/324.html" | relative_url }})
+
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
 
 The in-game day must be a multiple of 3—for example, day 3, 6 or 9.
 
@@ -390,6 +464,8 @@ Win the battle before continuing.
 
 ### 35. Defeat [#327 Garage Master]({{ "/rivals/326.html" | relative_url }})
 
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
+
 The in-game day must be a multiple of 7—for example, day 7, 14 or 21.
 
 **You challenge them** — Drive **A80RZ or A80SZ or A80RZM or A80SZM** or have a saved driving classification of **3 or higher** to avoid a possible refusal.
@@ -401,6 +477,8 @@ The in-game day must be a multiple of 7—for example, day 7, 14 or 21.
 Win the battle before continuing.
 
 ### 36. Defeat [#331 Caffeine Freak]({{ "/rivals/330.html" | relative_url }})
+
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
 
 The in-game day number must contain a 3—for example, day 3, 13 or 30.
 
@@ -414,6 +492,8 @@ Win the battle before continuing.
 
 ### 37. Defeat [#334 Cy the Barbarian]({{ "/rivals/333.html" | relative_url }})
 
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
+
 The in-game day number must be at least 100.
 
 **You challenge them** — Drive **GF8W4 or GF8W5 or GF8W6** or have a saved driving classification of **6 or higher** to avoid a possible refusal.
@@ -425,6 +505,8 @@ The in-game day number must be at least 100.
 Win the battle before continuing.
 
 ### 38. Defeat [#337 Wildman]({{ "/rivals/336.html" | relative_url }})
+
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
 
 The in-game day number must be odd.
 
@@ -438,11 +520,15 @@ Win the battle before continuing.
 
 ### 39. Defeat [#338 Gamblin' Fool]({{ "/rivals/337.html" | relative_url }})
 
+**Car class — any A, B or C.** Meet the odometer, garage, money, day or other conditions listed below.
+
 The in-game day number must be divisible by 11 below day 100, 111 from day 100 to 999, or 1,111 from day 1,000 onward.
 
 Win the battle before continuing.
 
 ### 40. Defeat [#349 Pop Freak]({{ "/rivals/348.html" | relative_url }})
+
+**Car class — any A, B or C.** Meet the odometer, garage, money, day or other conditions listed below.
 
 The in-game day must be a multiple of 7—for example, day 7, 14 or 21.
 
@@ -450,11 +536,15 @@ Win the battle before continuing.
 
 ### 41. Defeat [#350 Bloody Mary]({{ "/rivals/349.html" | relative_url }})
 
+**Car class — any A, B or C.** Meet the odometer, garage, money, day or other conditions listed below.
+
 [Pop Freak (#349)]({{ "/rivals/348.html" | relative_url }}) must be on your defeated list. A win carried over with Keep Garage counts.
 
 Win the battle before continuing.
 
 ### 42. Defeat [#328 Thrill Seeker]({{ "/rivals/327.html" | relative_url }})
+
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
 
 [Brown Nose (#029)]({{ "/rivals/028.html" | relative_url }}) must be on your defeated list. A win carried over with Keep Garage counts.
 
@@ -468,6 +558,8 @@ Win the battle before continuing.
 
 ### 43. Defeat [#330 Lone Wolf]({{ "/rivals/329.html" | relative_url }})
 
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
+
 [Lone Survivor (#174)]({{ "/rivals/173.html" | relative_url }}) must be on your defeated list. A win carried over with Keep Garage counts.
 
 **You challenge them** — Drive **SW20GT or SW20G** or have a saved driving classification of **7 or higher** to avoid a possible refusal.
@@ -479,6 +571,8 @@ Win the battle before continuing.
 Win the battle before continuing.
 
 ### 44. Defeat [#340 Mosquito Man]({{ "/rivals/339.html" | relative_url }})
+
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
 
 [Pickup (#167)]({{ "/rivals/166.html" | relative_url }}) must be on your defeated list. A win carried over with Keep Garage counts.
 
@@ -492,11 +586,15 @@ Win the battle before continuing.
 
 ### 45. Defeat [#326 Safe Zone]({{ "/rivals/325.html" | relative_url }})
 
+**Car class — any A, B or C.** Meet the odometer, garage, money, day or other conditions listed below.
+
 Total Quest driving distance must be at least 50 km.
 
 Win the battle before continuing.
 
 ### 46. Defeat [#329 Fire Storm]({{ "/rivals/328.html" | relative_url }})
+
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
 
 Total Quest driving distance must be at least 500 km.
 
@@ -510,11 +608,15 @@ Win the battle before continuing.
 
 ### 47. Defeat [#332 Phantom X]({{ "/rivals/331.html" | relative_url }})
 
+**Car class — any A, B or C.** Meet the odometer, garage, money, day or other conditions listed below.
+
 The selected car’s odometer must be at least 2,000 km.
 
 Win the battle before continuing.
 
 ### 48. Defeat [#346 Sherman the Conqueror]({{ "/rivals/345.html" | relative_url }})
+
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
 
 The selected car’s odometer must be at least 2,000 km.
 
@@ -528,6 +630,8 @@ Win the battle before continuing.
 
 ### 49. Defeat [#333 Raging Demon]({{ "/rivals/332.html" | relative_url }})
 
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
+
 **You challenge them** — Drive **T231 (Toyota Celica ZZT231)** or have a saved driving classification of **5 or higher** to avoid a possible refusal.
 
 **They challenge you** — You must be driving **T231 (Toyota Celica ZZT231)**.
@@ -537,6 +641,8 @@ Win the battle before continuing.
 Win the battle before continuing.
 
 ### 50. Defeat [#344 Catch Me Kate]({{ "/rivals/343.html" | relative_url }})
+
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
 
 **You challenge them** — Drive **EF8 or EF8G** or have a saved driving classification of **8 or higher** to avoid a possible refusal.
 
@@ -548,9 +654,13 @@ Win the battle before continuing.
 
 ### 51. Beat [#322 Purple Comet]({{ "/rivals/321.html" | relative_url }})
 
+**Car class — use C for this boss selection.** Select it before heading out for the boss and keep it active through the battle. You may use other classes between these boss steps, subject to individual rival requirements.
+
 Return to the garage and make your **Class C** car active before heading out. Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 52. Clear [Queen's Paradise]({{ "/teams/26.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -568,6 +678,8 @@ Finally, beat the leader, [#178 Cruiser Ken]({{ "/rivals/177.html" | relative_ur
 
 ### 53. Clear [RINGS]({{ "/teams/27.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 Beat [#192 Mumbler]({{ "/rivals/191.html" | relative_url }}), [#191 Road Rage]({{ "/rivals/190.html" | relative_url }}), [#190 Race Addict]({{ "/rivals/189.html" | relative_url }}), [#189 The Brat]({{ "/rivals/188.html" | relative_url }}) **on your first encounter with each member**. Do not lose or draw against them before you beat them for the first time this run.
@@ -584,9 +696,13 @@ Finally, beat the leader, [#185 Ghost Rider]({{ "/rivals/184.html" | relative_ur
 
 ### 54. Beat [#305 Midnight Rose]({{ "/rivals/304.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 55. Clear [CATZ]({{ "/teams/28.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -604,6 +720,8 @@ Finally, beat the leader, [#193 Red Avenger]({{ "/rivals/192.html" | relative_ur
 
 ### 56. Clear [The Road of Justice]({{ "/teams/29.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 Beat [#206 School Girl]({{ "/rivals/205.html" | relative_url }}), [#205 Joe Cool]({{ "/rivals/204.html" | relative_url }}), [#204 Blue Thunder]({{ "/rivals/203.html" | relative_url }}), [#203 Mean Machine]({{ "/rivals/202.html" | relative_url }}) **on your first encounter with each member**. Do not lose or draw against them before you beat them for the first time this run.
@@ -620,15 +738,21 @@ Finally, beat the leader, [#200 Eavesdropper Ed]({{ "/rivals/199.html" | relativ
 
 ### 57. Beat [#317 Hurricane Hugh]({{ "/rivals/316.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 58. Clear [EXPLOSION]({{ "/teams/30.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 Beat [#212 The Dancer]({{ "/rivals/211.html" | relative_url }}), [#211 Blue Phoenix]({{ "/rivals/210.html" | relative_url }}), [#210 Silent Sachs]({{ "/rivals/209.html" | relative_url }}), [#209 Nowhere Man]({{ "/rivals/208.html" | relative_url }}), [#208 Tune Man]({{ "/rivals/207.html" | relative_url }}).
 
 Finally, beat the leader, [#207 Whirlwind]({{ "/rivals/206.html" | relative_url }}).
 
 ### 59. Clear [HIGHWAY OUTLAW]({{ "/teams/31.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -646,9 +770,13 @@ Finally, beat the leader, [#213 Fun Freak]({{ "/rivals/212.html" | relative_url 
 
 ### 60. Beat [#306 Pressure Cooker]({{ "/rivals/305.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 61. Clear [DRY CRUISE]({{ "/teams/32.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -666,6 +794,8 @@ Finally, beat the leader, [#220 Rain Master]({{ "/rivals/219.html" | relative_ur
 
 ### 62. Clear [E.R.O.]({{ "/teams/33.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 Beat [#233 Jeckyl &amp; Hyde]({{ "/rivals/232.html" | relative_url }}), [#232 Nomad Nick]({{ "/rivals/231.html" | relative_url }}), [#231 Song Man]({{ "/rivals/230.html" | relative_url }}), [#230 Car Crazy]({{ "/rivals/229.html" | relative_url }}) **on your first encounter with each member**. Do not lose or draw against them before you beat them for the first time this run.
@@ -682,9 +812,13 @@ Finally, beat the leader, [#227 The Enforcer]({{ "/rivals/226.html" | relative_u
 
 ### 63. Beat [#318 Road Rebel]({{ "/rivals/317.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 64. Clear [TEAM ALPHA]({{ "/teams/34.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -702,9 +836,13 @@ Finally, beat the leader, [#234 Wild Wolf]({{ "/rivals/233.html" | relative_url 
 
 ### 65. Beat [#319 Mod Man]({{ "/rivals/318.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 66. Clear [RR]({{ "/teams/35.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -722,6 +860,8 @@ Finally, beat the leader, [#240 Road Prince]({{ "/rivals/239.html" | relative_ur
 
 ### 67. Clear [THUNDER DRAGOON]({{ "/teams/36.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 Beat [#254 Blue Dragon]({{ "/rivals/253.html" | relative_url }}), [#253 Gold Dragon]({{ "/rivals/252.html" | relative_url }}), [#252 Green Dragon]({{ "/rivals/251.html" | relative_url }}), [#251 Red Dragon]({{ "/rivals/250.html" | relative_url }}) **on your first encounter with each member**. Do not lose or draw against them before you beat them for the first time this run.
@@ -738,9 +878,13 @@ Finally, beat the leader, [#248 Black Dragon]({{ "/rivals/247.html" | relative_u
 
 ### 68. Beat [#307 Comeback King]({{ "/rivals/306.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 69. Clear [TRUE RIDE]({{ "/teams/37.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -758,6 +902,8 @@ Finally, beat the leader, [#255 Guts and Glory]({{ "/rivals/254.html" | relative
 
 ### 70. Clear [UNLIMITED]({{ "/teams/38.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 Beat [#268 Sleepy Head]({{ "/rivals/267.html" | relative_url }}), [#267 Road Ranger]({{ "/rivals/266.html" | relative_url }}), [#266 Big Boy]({{ "/rivals/265.html" | relative_url }}), [#265 Old Geezer]({{ "/rivals/264.html" | relative_url }}) **on your first encounter with each member**. Do not lose or draw against them before you beat them for the first time this run.
@@ -774,9 +920,13 @@ Finally, beat the leader, [#262 Seeker]({{ "/rivals/261.html" | relative_url }})
 
 ### 71. Beat [#320 Red Devil]({{ "/rivals/319.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 72. Clear [FANATIC FUTURE]({{ "/teams/39.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -794,6 +944,8 @@ Finally, beat the leader, [#269 Wangan Willy]({{ "/rivals/268.html" | relative_u
 
 ### 73. Clear [SPEED MASTER]({{ "/teams/40.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 Beat [#284 Cover Story]({{ "/rivals/283.html" | relative_url }}), [#283 Man Eater]({{ "/rivals/282.html" | relative_url }}), [#282 Piano Man]({{ "/rivals/281.html" | relative_url }}), [#281 Paranoid Paula]({{ "/rivals/280.html" | relative_url }}), [#280 Sea Breeze]({{ "/rivals/279.html" | relative_url }}) **on your first encounter with each member**. Do not lose or draw against them before you beat them for the first time this run.
@@ -810,9 +962,13 @@ Finally, beat the leader, [#276 The King]({{ "/rivals/275.html" | relative_url }
 
 ### 74. Beat [#308 White Knight]({{ "/rivals/307.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 75. Clear [COMMANDER]({{ "/teams/41.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -830,6 +986,8 @@ Finally, beat the leader, [#285 Strongman]({{ "/rivals/284.html" | relative_url 
 
 ### 76. Clear [DOUBLE MIND]({{ "/teams/42.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 Beat [#298 Doubting Thomas]({{ "/rivals/297.html" | relative_url }}), [#297 Angel of Death]({{ "/rivals/296.html" | relative_url }}), [#296 Tailgater]({{ "/rivals/295.html" | relative_url }}), [#295 Hit &amp; Run]({{ "/rivals/294.html" | relative_url }}) **on your first encounter with each member**. Do not lose or draw against them before you beat them for the first time this run.
@@ -846,6 +1004,8 @@ Finally, beat the leader, [#292 Evil Eye]({{ "/rivals/291.html" | relative_url }
 
 ### 77. Beat [#321 Full Moon Eve]({{ "/rivals/320.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 78. Build the one-car odometer to 3,000 km
@@ -853,6 +1013,8 @@ Make a manual save before the outing so you can reload if the wrong boss is enco
 Keep your original car as your only owned car. Reach at least 3,000 km on its odometer before the next step. Rainman and Seeker have already been included in the team steps above.
 
 ### 79. Defeat [#371 Rainy Day]({{ "/rivals/370.html" | relative_url }})
+
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
 
 You must own exactly one car across the garage.
 
@@ -867,6 +1029,8 @@ The selected car’s odometer must be at least 3,000 km.
 Win the battle before continuing.
 
 ### 80. Defeat [#370 Faithful Fred]({{ "/rivals/369.html" | relative_url }})
+
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
 
 [Rainy Day (#371)]({{ "/rivals/370.html" | relative_url }}) must be on your defeated list. A win carried over with Keep Garage counts.
 
@@ -884,6 +1048,8 @@ Rainy Day is now recorded, so you can expand the garage. Buy a car with less tha
 
 ### 82. Defeat [#357 Healthy Henry]({{ "/rivals/356.html" | relative_url }})
 
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
+
 The selected car’s odometer must be less than 30 km.
 
 **You challenge them** — Drive **Z32VS or Z32ZX** or have a saved driving classification of **10 or higher** to avoid a possible refusal.
@@ -895,6 +1061,8 @@ The selected car’s odometer must be less than 30 km.
 Win the battle before continuing.
 
 ### 83. Defeat [#362 Stalking Death]({{ "/rivals/361.html" | relative_url }})
+
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
 
 The selected car’s odometer must be less than 30 km.
 
@@ -908,17 +1076,23 @@ Win the battle before continuing.
 
 ### 84. Defeat [#356 Engine Ear]({{ "/rivals/355.html" | relative_url }})
 
+**Car class — any A, B or C.** Meet the odometer, garage, money, day or other conditions listed below.
+
 The selected car’s odometer must be less than 1,000 km.
 
 Win the battle before continuing.
 
 ### 85. Defeat [#352 Dark Desperado]({{ "/rivals/351.html" | relative_url }})
 
+**Car class — any A, B or C.** Meet the odometer, garage, money, day or other conditions listed below.
+
 Total Quest driving distance must be at least 50 km.
 
 Win the battle before continuing.
 
 ### 86. Defeat [#367 Safe Racer]({{ "/rivals/366.html" | relative_url }})
+
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
 
 [Dark Desperado (#352)]({{ "/rivals/351.html" | relative_url }}) must be on your defeated list. A win carried over with Keep Garage counts.
 
@@ -931,6 +1105,8 @@ Win the battle before continuing.
 Win the battle before continuing.
 
 ### 87. Defeat [#351 Grim Reaper]({{ "/rivals/350.html" | relative_url }})
+
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
 
 The game’s real-time calendar hour must be less than 3 (midnight through 02:59 on the system clock).
 
@@ -946,6 +1122,8 @@ Win the battle before continuing.
 
 ### 88. Defeat [#353 Road Master]({{ "/rivals/352.html" | relative_url }})
 
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
+
 The in-game day must be a multiple of 7—for example, day 7, 14 or 21.
 
 Total Quest driving distance must be at least 1,000 km.
@@ -959,6 +1137,8 @@ Total Quest driving distance must be at least 1,000 km.
 Win the battle before continuing.
 
 ### 89. Defeat [#354 Underdog]({{ "/rivals/353.html" | relative_url }})
+
+**Car choice — specific car required below.** Any A/B/C class is allowed by the run’s boss plan here, but you must use one of the listed models for this rival.
 
 Return to the garage. Buy one of the cars named below if you do not own one, and select it as your active car.
 
@@ -975,6 +1155,8 @@ Buy enough cars to own at least 50. Include a Class B car for run 2 and a Class 
 **Unverified budget checkpoint.** The route has not established the earnings and purchase budget for reaching 50 cars here. Keep the first-stage boss choices for later runs in mind when selecting your active car.
 
 ### 91. Defeat [#355 Race Queen]({{ "/rivals/354.html" | relative_url }})
+
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
 
 You must own at least 50 cars across the garage.
 
@@ -994,11 +1176,15 @@ Spend down to exactly 0 CP before approaching Receding Rich.
 
 ### 93. Defeat [#358 Receding Rich]({{ "/rivals/357.html" | relative_url }})
 
+**Car class — any A, B or C.** Meet the odometer, garage, money, day or other conditions listed below.
+
 The current CP balance must be 0.
 
 Win the battle before continuing.
 
 ### 94. Defeat [#359 Green Thumb]({{ "/rivals/358.html" | relative_url }})
+
+**Car choice — specific car required below.** Any A/B/C class is allowed by the run’s boss plan here, but you must use one of the listed models for this rival.
 
 Return to the garage. Buy one of the cars named below if you do not own one, and select it as your active car.
 
@@ -1009,6 +1195,8 @@ That car also passes the challenge check. A higher driving classification cannot
 Win the battle before continuing.
 
 ### 95. Defeat [#360 Mad Dieter]({{ "/rivals/359.html" | relative_url }})
+
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
 
 [Lone Survivor (#174)]({{ "/rivals/173.html" | relative_url }}) must be on your defeated list. A win carried over with Keep Garage counts.
 
@@ -1022,17 +1210,23 @@ Win the battle before continuing.
 
 ### 96. Defeat [#361 Parking Master]({{ "/rivals/360.html" | relative_url }})
 
+**Car class — any A, B or C.** Meet the odometer, garage, money, day or other conditions listed below.
+
 You must own more than 30 cars across the garage.
 
 Win the battle before continuing.
 
 ### 97. Defeat [#363 Showoff Sid]({{ "/rivals/362.html" | relative_url }})
 
+**Car class — any A, B or C.** Meet the odometer, garage, money, day or other conditions listed below.
+
 The in-game day number must be at least 100.
 
 Win the battle before continuing.
 
 ### 98. Defeat [#364 Late-Night Cinderella]({{ "/rivals/363.html" | relative_url }})
+
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
 
 The game’s real-time calendar hour must be less than 3 (midnight through 02:59 on the system clock).
 
@@ -1046,6 +1240,8 @@ Win the battle before continuing.
 
 ### 99. Defeat [#365 Speed Box]({{ "/rivals/364.html" | relative_url }})
 
+**Car choice — specific car required below.** Any A/B/C class is allowed by the run’s boss plan here, but you must use one of the listed models for this rival.
+
 Return to the garage. Buy one of the cars named below if you do not own one, and select it as your active car.
 
 [Seeker (#262)]({{ "/rivals/261.html" | relative_url }}) must be on your defeated list. A win carried over with Keep Garage counts.
@@ -1058,11 +1254,15 @@ Win the battle before continuing.
 
 ### 100. Defeat [#366 Zero]({{ "/rivals/365.html" | relative_url }})
 
+**Car class — any A, B or C.** Meet the odometer, garage, money, day or other conditions listed below.
+
 The in-game day number must be at least 365.
 
 Win the battle before continuing.
 
 ### 101. Defeat [#368 Iron Man]({{ "/rivals/367.html" | relative_url }})
+
+**Car class — any A, B or C.** Meet the odometer, garage, money, day or other conditions listed below.
 
 The in-game day must be a multiple of 5—for example, day 5, 10 or 15.
 
@@ -1076,11 +1276,15 @@ After the preceding battles, spend down again to 500 CP or less.
 
 ### 103. Defeat [#369 Resort Dude]({{ "/rivals/368.html" | relative_url }})
 
+**Car class — any A, B or C.** Meet the odometer, garage, money, day or other conditions listed below.
+
 The current CP balance must be 500 or less.
 
 Win the battle before continuing.
 
 ### 104. Beat [#324 ???]({{ "/rivals/323.html" | relative_url }})
+
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
 
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
@@ -1093,9 +1297,11 @@ Complete the ending and save your progress. Choose **Keep Garage** to begin run 
 
 ### 106. Buy or switch to Class B
 
-Return to the garage. If you do not own a Class B car, buy one now. Select it before heading out. Repeat the team wins below even if those rivals were defeated in run 1. This run uses different special-member conditions and different bosses.
+Return to the garage. If you do not own a Class B car, buy one now. You may use any class for the team steps, but select Class B before each named early boss selection. Repeat the team wins below even if those rivals were defeated in run 1. This run uses different special-member conditions and different bosses.
 
 ### 107. Clear [ROLLING GUY]({{ "/teams/00.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 Beat [#006 Rolling Boy No. 6]({{ "/rivals/005.html" | relative_url }}), [#005 Rolling Boy No. 5]({{ "/rivals/004.html" | relative_url }}), [#004 Rolling Boy No. 4]({{ "/rivals/003.html" | relative_url }}), [#003 Rolling Boy No. 3]({{ "/rivals/002.html" | relative_url }}), [#002 Rolling Boy No. 2]({{ "/rivals/001.html" | relative_url }}).
 
@@ -1103,11 +1309,15 @@ Finally, beat the leader, [#001 Rolling Boy No. 1]({{ "/rivals/000.html" | relat
 
 ### 108. Clear [LITTLE GANG]({{ "/teams/01.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 Beat [#012 Lazy Bones]({{ "/rivals/011.html" | relative_url }}), [#011 Comeback Kid]({{ "/rivals/010.html" | relative_url }}), [#010 The Snake]({{ "/rivals/009.html" | relative_url }}), [#009 Funny Bone]({{ "/rivals/008.html" | relative_url }}), [#008 Can Man]({{ "/rivals/007.html" | relative_url }}).
 
 Finally, beat the leader, [#007 Joy Rider]({{ "/rivals/006.html" | relative_url }}).
 
 ### 109. Clear [KNIFE &amp; FORKS]({{ "/teams/02.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1123,6 +1333,8 @@ Finally, beat the leader, [#013 Mr. Full Course]({{ "/rivals/012.html" | relativ
 
 ### 110. Clear [SS LIMITED]({{ "/teams/03.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 First, lose or draw against [#027 Quick Start]({{ "/rivals/026.html" | relative_url }}). Then beat them. Beat [#026 Loco Brain]({{ "/rivals/025.html" | relative_url }}), [#025 Speed Demon]({{ "/rivals/024.html" | relative_url }}), [#024 Car Killa]({{ "/rivals/023.html" | relative_url }}) on your first encounter with each. This gives exactly one ordinary member a prior encounter.
@@ -1137,9 +1349,13 @@ Finally, beat the leader, [#020 Speed Freak]({{ "/rivals/019.html" | relative_ur
 
 ### 111. Beat [#300 Road Master]({{ "/rivals/299.html" | relative_url }})
 
+**Car class — use B for this boss selection.** Select it before heading out for the boss and keep it active through the battle. You may use other classes between these boss steps, subject to individual rival requirements.
+
 Return to the garage and make your **Class B** car active before heading out. Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 112. Clear [BLACK KNIGHTS]({{ "/teams/04.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1155,6 +1371,8 @@ Finally, beat the leader, [#028 The Dragon]({{ "/rivals/027.html" | relative_url
 
 ### 113. Clear [FINE DRIVE]({{ "/teams/05.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 First, lose or draw against [#042 My Way]({{ "/rivals/041.html" | relative_url }}). Then beat them. Beat [#041 Newbie]({{ "/rivals/040.html" | relative_url }}), [#040 FR Freak]({{ "/rivals/039.html" | relative_url }}), [#039 2000cc]({{ "/rivals/038.html" | relative_url }}) on your first encounter with each. This gives exactly one ordinary member a prior encounter.
@@ -1169,11 +1387,15 @@ Finally, beat the leader, [#035 Mr. Control]({{ "/rivals/034.html" | relative_ur
 
 ### 114. Clear [CURVING EDGE]({{ "/teams/06.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 Beat [#048 Low Joe]({{ "/rivals/047.html" | relative_url }}), [#047 Mad Mary]({{ "/rivals/046.html" | relative_url }}), [#046 Professor Getts]({{ "/rivals/045.html" | relative_url }}), [#045 Blue Flash]({{ "/rivals/044.html" | relative_url }}), [#044 No Slip]({{ "/rivals/043.html" | relative_url }}).
 
 Finally, beat the leader, [#043 Expressway Prince]({{ "/rivals/042.html" | relative_url }}).
 
 ### 115. Clear [GALAXY RACERS]({{ "/teams/07.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 Beat [#054 Surfer Chick]({{ "/rivals/053.html" | relative_url }}), [#053 Street Bunny]({{ "/rivals/052.html" | relative_url }}), [#052 Tiger Tread]({{ "/rivals/051.html" | relative_url }}), [#051 Nasty]({{ "/rivals/050.html" | relative_url }}), [#050 Arrow]({{ "/rivals/049.html" | relative_url }}).
 
@@ -1181,9 +1403,13 @@ Finally, beat the leader, [#049 Nice Guy]({{ "/rivals/048.html" | relative_url }
 
 ### 116. Beat [#310 Speed Angel]({{ "/rivals/309.html" | relative_url }})
 
+**Car class — use B for this boss selection.** Select it before heading out for the boss and keep it active through the battle. You may use other classes between these boss steps, subject to individual rival requirements.
+
 Return to the garage and make your **Class B** car active before heading out. Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 117. Clear [MAX RACING]({{ "/teams/08.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1199,11 +1425,15 @@ Finally, beat the leader, [#055 Speed Demon]({{ "/rivals/054.html" | relative_ur
 
 ### 118. Clear [ELEGANT WILD]({{ "/teams/09.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 Beat [#068 Mellow Yellow]({{ "/rivals/067.html" | relative_url }}), [#067 Fashion Queen]({{ "/rivals/066.html" | relative_url }}), [#066 Ladies Man]({{ "/rivals/065.html" | relative_url }}), [#065 Mr. Cool]({{ "/rivals/064.html" | relative_url }}), [#064 Tune Freak]({{ "/rivals/063.html" | relative_url }}).
 
 Finally, beat the leader, [#063 Red Racer]({{ "/rivals/062.html" | relative_url }}).
 
 ### 119. Clear [DEPARTURES]({{ "/teams/10.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1219,6 +1449,8 @@ Finally, beat the leader, [#069 Capt. Sam]({{ "/rivals/068.html" | relative_url 
 
 ### 120. Clear [TWISTER]({{ "/teams/11.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 First, lose or draw against [#082 Down &amp; Out]({{ "/rivals/081.html" | relative_url }}). Then beat them. Beat [#081 Rich Rick]({{ "/rivals/080.html" | relative_url }}), [#080 Shooting Star]({{ "/rivals/079.html" | relative_url }}), [#079 Groucho]({{ "/rivals/078.html" | relative_url }}) on your first encounter with each. This gives exactly one ordinary member a prior encounter.
@@ -1233,17 +1465,23 @@ Finally, beat the leader, [#076 The Hellion]({{ "/rivals/075.html" | relative_ur
 
 ### 121. Clear [Diamond Image]({{ "/teams/12.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 Beat [#088 Aero Angel]({{ "/rivals/087.html" | relative_url }}), [#087 Radar Racer]({{ "/rivals/086.html" | relative_url }}), [#086 Rhythm Freak]({{ "/rivals/085.html" | relative_url }}), [#085 Tornedo]({{ "/rivals/084.html" | relative_url }}), [#084 Charge Man]({{ "/rivals/083.html" | relative_url }}).
 
 Finally, beat the leader, [#083 Savage Steve]({{ "/rivals/082.html" | relative_url }}).
 
 ### 122. Clear [RHYTHM BOX]({{ "/teams/13.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 Beat [#094 The Dealer]({{ "/rivals/093.html" | relative_url }}), [#093 Pink Groove]({{ "/rivals/092.html" | relative_url }}), [#092 Night Man]({{ "/rivals/091.html" | relative_url }}), [#091 Mozart Man]({{ "/rivals/090.html" | relative_url }}), [#090 Jazzman]({{ "/rivals/089.html" | relative_url }}).
 
 Finally, beat the leader, [#089 Hip Hop Junky]({{ "/rivals/088.html" | relative_url }}).
 
 ### 123. Clear [WIND STARS]({{ "/teams/14.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1259,6 +1497,8 @@ Finally, beat the leader, [#095 Requiem]({{ "/rivals/094.html" | relative_url }}
 
 ### 124. Clear [Harmonize]({{ "/teams/15.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 First, lose or draw against [#109 Dreamer]({{ "/rivals/108.html" | relative_url }}). Then beat them. Beat [#108 Corner Master]({{ "/rivals/107.html" | relative_url }}), [#107 Spellbinder Steve]({{ "/rivals/106.html" | relative_url }}), [#106 Aero Star]({{ "/rivals/105.html" | relative_url }}) on your first encounter with each. This gives exactly one ordinary member a prior encounter.
@@ -1273,15 +1513,21 @@ Finally, beat the leader, [#103 Diamond Dale]({{ "/rivals/102.html" | relative_u
 
 ### 125. Beat [#303 Maximizer]({{ "/rivals/302.html" | relative_url }})
 
+**Car class — use B for this boss selection.** Select it before heading out for the boss and keep it active through the battle. You may use other classes between these boss steps, subject to individual rival requirements.
+
 Return to the garage and make your **Class B** car active before heading out. Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 126. Clear [Super Speed Wagon]({{ "/teams/16.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 Beat [#115 The Wiz]({{ "/rivals/114.html" | relative_url }}), [#114 Hard Shock]({{ "/rivals/113.html" | relative_url }}), [#113 Light Rider]({{ "/rivals/112.html" | relative_url }}), [#112 Bumbler]({{ "/rivals/111.html" | relative_url }}), [#111 Grip Freak]({{ "/rivals/110.html" | relative_url }}).
 
 Finally, beat the leader, [#110 Revolution]({{ "/rivals/109.html" | relative_url }}).
 
 ### 127. Clear [ANOTHER STAR]({{ "/teams/17.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1297,6 +1543,8 @@ Finally, beat the leader, [#116 The Natural]({{ "/rivals/115.html" | relative_ur
 
 ### 128. Clear [R.GANGS]({{ "/teams/18.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 First, lose or draw against [#129 Osaka Kid]({{ "/rivals/128.html" | relative_url }}). Then beat them. Beat [#128 Rev Freak]({{ "/rivals/127.html" | relative_url }}), [#127 Lead Foot]({{ "/rivals/126.html" | relative_url }}), [#126 Hot Head]({{ "/rivals/125.html" | relative_url }}) on your first encounter with each. This gives exactly one ordinary member a prior encounter.
@@ -1311,15 +1559,21 @@ Finally, beat the leader, [#123 King James]({{ "/rivals/122.html" | relative_url
 
 ### 129. Clear [CUPID ARROWS]({{ "/teams/19.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 Beat [#135 Heartbreak Kid]({{ "/rivals/134.html" | relative_url }}), [#134 Tokyo Tami]({{ "/rivals/133.html" | relative_url }}), [#133 Marathon Mary]({{ "/rivals/132.html" | relative_url }}), [#132 Moonlight Kid]({{ "/rivals/131.html" | relative_url }}), [#131 White Rider]({{ "/rivals/130.html" | relative_url }}).
 
 Finally, beat the leader, [#130 Cool Cat]({{ "/rivals/129.html" | relative_url }}).
 
 ### 130. Beat [#313 Hot Dog]({{ "/rivals/312.html" | relative_url }})
 
+**Car class — use B for this boss selection.** Select it before heading out for the boss and keep it active through the battle. You may use other classes between these boss steps, subject to individual rival requirements.
+
 Return to the garage and make your **Class B** car active before heading out. Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 131. Clear [TOKIO JUNGLE]({{ "/teams/20.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1335,6 +1589,8 @@ Finally, beat the leader, [#136 Danger Freak]({{ "/rivals/135.html" | relative_u
 
 ### 132. Clear [TR RACING]({{ "/teams/21.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 First, lose or draw against [#149 Tokyo Kid]({{ "/rivals/148.html" | relative_url }}). Then beat them. Beat [#148 Wipeout Williams]({{ "/rivals/147.html" | relative_url }}), [#147 Pit Master]({{ "/rivals/146.html" | relative_url }}), [#146 The Geezer]({{ "/rivals/145.html" | relative_url }}) on your first encounter with each. This gives exactly one ordinary member a prior encounter.
@@ -1348,6 +1604,8 @@ Finally, beat the leader, [#143 Dark Racer]({{ "/rivals/142.html" | relative_url
 **Save checkpoint** — After beating the special member and leader, return to the garage and save the successful result before starting the next team.
 
 ### 133. Clear [TOP LEVEL]({{ "/teams/22.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1363,6 +1621,8 @@ Finally, beat the leader, [#150 Rally King]({{ "/rivals/149.html" | relative_url
 
 ### 134. Clear [FREE WAY]({{ "/teams/23.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 First, lose or draw against [#165 Max Credit]({{ "/rivals/164.html" | relative_url }}). Then beat them. Beat [#164 Accelerator Al]({{ "/rivals/163.html" | relative_url }}), [#163 Rocky]({{ "/rivals/162.html" | relative_url }}), [#162 Dirty Dennis]({{ "/rivals/161.html" | relative_url }}), [#161 Roadrunner]({{ "/rivals/160.html" | relative_url }}) on your first encounter with each. This gives exactly one ordinary member a prior encounter.
@@ -1377,6 +1637,8 @@ Finally, beat the leader, [#157 Master Racer]({{ "/rivals/156.html" | relative_u
 
 ### 135. Clear [RATT]({{ "/teams/24.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 First, lose or draw against [#171 Drift Queen]({{ "/rivals/170.html" | relative_url }}). Then beat them. Beat [#170 Game Guy]({{ "/rivals/169.html" | relative_url }}) on your first encounter with each. This gives exactly one ordinary member a prior encounter.
@@ -1390,6 +1652,8 @@ Finally, beat the leader, [#166 Farm Boy]({{ "/rivals/165.html" | relative_url }
 **Save checkpoint** — After beating the special member and leader, return to the garage and save the successful result before starting the next team.
 
 ### 136. Clear [GESELLSCHAFT]({{ "/teams/25.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1407,6 +1671,8 @@ Finally, beat the leader, [#172 Time Miser]({{ "/rivals/171.html" | relative_url
 
 ### 137. Beat [#315 Shadow Eye]({{ "/rivals/314.html" | relative_url }})
 
+**Car class — use B for this boss selection.** Select it before heading out for the boss and keep it active through the battle. You may use other classes between these boss steps, subject to individual rival requirements. Shadow Eye can be selected with either Class B or C; the class stated here follows this run’s route.
+
 Return to the garage and make your **Class B** car active before heading out. Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 138. Complete the remaining early Wanderers before Purple Comet
@@ -1414,6 +1680,8 @@ Return to the garage and make your **Class B** car active before heading out. Ma
 Do not fight Purple Comet yet. You may switch to the cars required by the following Wanderers. After finishing them, return to Class B before heading out for Purple Comet.
 
 ### 139. Defeat [#345 Typhoon Rider]({{ "/rivals/344.html" | relative_url }})
+
+**Car class — any A, B or C.** Meet the odometer, garage, money, day or other conditions listed below.
 
 [Rainman (#223)]({{ "/rivals/222.html" | relative_url }}) must be on your defeated list. A win carried over with Keep Garage counts.
 
@@ -1423,17 +1691,23 @@ Win the battle before continuing.
 
 ### 140. Defeat [#335 Wasted Speed]({{ "/rivals/334.html" | relative_url }})
 
+**Car class — any A, B or C.** Meet the odometer, garage, money, day or other conditions listed below.
+
 You must own more than 10 cars across the garage.
 
 Win the battle before continuing.
 
 ### 141. Defeat [#339 Red Light]({{ "/rivals/338.html" | relative_url }})
 
+**Car class — any A, B or C.** Meet the odometer, garage, money, day or other conditions listed below.
+
 The current CP balance must be at least 1,000,000.
 
 Win the battle before continuing.
 
 ### 142. Defeat [#341 Restless Angel]({{ "/rivals/340.html" | relative_url }})
+
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
 
 The current CP balance must be at least 500,000.
 
@@ -1447,6 +1721,8 @@ Win the battle before continuing.
 
 ### 143. Defeat [#336 Babe Master]({{ "/rivals/335.html" | relative_url }})
 
+**Car choice — specific car required below.** Any A/B/C class is allowed by the run’s boss plan here, but you must use one of the listed models for this rival.
+
 Return to the garage. Buy one of the cars named below if you do not own one, and select it as your active car.
 
 To make this rival appear, drive [964T]({{ "/cars/068.html" | relative_url }}) or [964C2]({{ "/cars/069.html" | relative_url }}).
@@ -1456,6 +1732,8 @@ That car also passes the challenge check. A higher driving classification cannot
 Win the battle before continuing.
 
 ### 144. Defeat [#342 Silver Wolf]({{ "/rivals/341.html" | relative_url }})
+
+**Car choice — specific car required below.** Any A/B/C class is allowed by the run’s boss plan here, but you must use one of the listed models for this rival.
 
 Return to the garage. Buy one of the cars named below if you do not own one, and select it as your active car.
 
@@ -1469,6 +1747,8 @@ Win the battle before continuing.
 
 ### 145. Defeat [#343 Mechanic Matt]({{ "/rivals/342.html" | relative_url }})
 
+**Car choice — specific car required below.** Any A/B/C class is allowed by the run’s boss plan here, but you must use one of the listed models for this rival.
+
 Return to the garage. Buy one of the cars named below if you do not own one, and select it as your active car.
 
 To make this rival appear, drive [E34]({{ "/cars/091.html" | relative_url }}).
@@ -1478,6 +1758,8 @@ That car also passes the challenge check. A higher driving classification cannot
 Win the battle before continuing.
 
 ### 146. Defeat [#347 Corner Master]({{ "/rivals/346.html" | relative_url }})
+
+**Car choice — specific car required below.** Any A/B/C class is allowed by the run’s boss plan here, but you must use one of the listed models for this rival.
 
 Return to the garage. Buy one of the cars named below if you do not own one, and select it as your active car.
 
@@ -1489,6 +1771,8 @@ Win the battle before continuing.
 
 ### 147. Defeat [#348 Speed Skater]({{ "/rivals/347.html" | relative_url }})
 
+**Car choice — specific car required below.** Any A/B/C class is allowed by the run’s boss plan here, but you must use one of the listed models for this rival.
+
 Return to the garage. Buy one of the cars named below if you do not own one, and select it as your active car.
 
 To make this rival appear, drive [SAGTX]({{ "/cars/121.html" | relative_url }}).
@@ -1499,9 +1783,13 @@ Win the battle before continuing.
 
 ### 148. Beat [#322 Purple Comet]({{ "/rivals/321.html" | relative_url }})
 
+**Car class — use B for this boss selection.** Select it before heading out for the boss and keep it active through the battle. You may use other classes between these boss steps, subject to individual rival requirements.
+
 Return to the garage and make your **Class B** car active before heading out. Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 149. Clear [Queen's Paradise]({{ "/teams/26.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1517,6 +1805,8 @@ Finally, beat the leader, [#178 Cruiser Ken]({{ "/rivals/177.html" | relative_ur
 
 ### 150. Clear [RINGS]({{ "/teams/27.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 First, lose or draw against [#192 Mumbler]({{ "/rivals/191.html" | relative_url }}). Then beat them. Beat [#191 Road Rage]({{ "/rivals/190.html" | relative_url }}), [#190 Race Addict]({{ "/rivals/189.html" | relative_url }}), [#189 The Brat]({{ "/rivals/188.html" | relative_url }}) on your first encounter with each. This gives exactly one ordinary member a prior encounter.
@@ -1531,9 +1821,13 @@ Finally, beat the leader, [#185 Ghost Rider]({{ "/rivals/184.html" | relative_ur
 
 ### 151. Beat [#305 Midnight Rose]({{ "/rivals/304.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 152. Clear [CATZ]({{ "/teams/28.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1549,6 +1843,8 @@ Finally, beat the leader, [#193 Red Avenger]({{ "/rivals/192.html" | relative_ur
 
 ### 153. Clear [The Road of Justice]({{ "/teams/29.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 First, lose or draw against [#206 School Girl]({{ "/rivals/205.html" | relative_url }}). Then beat them. Beat [#205 Joe Cool]({{ "/rivals/204.html" | relative_url }}), [#204 Blue Thunder]({{ "/rivals/203.html" | relative_url }}), [#203 Mean Machine]({{ "/rivals/202.html" | relative_url }}) on your first encounter with each. This gives exactly one ordinary member a prior encounter.
@@ -1563,15 +1859,21 @@ Finally, beat the leader, [#200 Eavesdropper Ed]({{ "/rivals/199.html" | relativ
 
 ### 154. Beat [#317 Hurricane Hugh]({{ "/rivals/316.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 155. Clear [EXPLOSION]({{ "/teams/30.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 Beat [#212 The Dancer]({{ "/rivals/211.html" | relative_url }}), [#211 Blue Phoenix]({{ "/rivals/210.html" | relative_url }}), [#210 Silent Sachs]({{ "/rivals/209.html" | relative_url }}), [#209 Nowhere Man]({{ "/rivals/208.html" | relative_url }}), [#208 Tune Man]({{ "/rivals/207.html" | relative_url }}).
 
 Finally, beat the leader, [#207 Whirlwind]({{ "/rivals/206.html" | relative_url }}).
 
 ### 156. Clear [HIGHWAY OUTLAW]({{ "/teams/31.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1587,9 +1889,13 @@ Finally, beat the leader, [#213 Fun Freak]({{ "/rivals/212.html" | relative_url 
 
 ### 157. Beat [#306 Pressure Cooker]({{ "/rivals/305.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 158. Clear [DRY CRUISE]({{ "/teams/32.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1605,6 +1911,8 @@ Finally, beat the leader, [#220 Rain Master]({{ "/rivals/219.html" | relative_ur
 
 ### 159. Clear [E.R.O.]({{ "/teams/33.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 First, lose or draw against [#233 Jeckyl &amp; Hyde]({{ "/rivals/232.html" | relative_url }}). Then beat them. Beat [#232 Nomad Nick]({{ "/rivals/231.html" | relative_url }}), [#231 Song Man]({{ "/rivals/230.html" | relative_url }}), [#230 Car Crazy]({{ "/rivals/229.html" | relative_url }}) on your first encounter with each. This gives exactly one ordinary member a prior encounter.
@@ -1619,9 +1927,13 @@ Finally, beat the leader, [#227 The Enforcer]({{ "/rivals/226.html" | relative_u
 
 ### 160. Beat [#318 Road Rebel]({{ "/rivals/317.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 161. Clear [TEAM ALPHA]({{ "/teams/34.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1637,9 +1949,13 @@ Finally, beat the leader, [#234 Wild Wolf]({{ "/rivals/233.html" | relative_url 
 
 ### 162. Beat [#319 Mod Man]({{ "/rivals/318.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 163. Clear [RR]({{ "/teams/35.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1655,6 +1971,8 @@ Finally, beat the leader, [#240 Road Prince]({{ "/rivals/239.html" | relative_ur
 
 ### 164. Clear [THUNDER DRAGOON]({{ "/teams/36.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 First, lose or draw against [#254 Blue Dragon]({{ "/rivals/253.html" | relative_url }}). Then beat them. Beat [#253 Gold Dragon]({{ "/rivals/252.html" | relative_url }}), [#252 Green Dragon]({{ "/rivals/251.html" | relative_url }}), [#251 Red Dragon]({{ "/rivals/250.html" | relative_url }}) on your first encounter with each. This gives exactly one ordinary member a prior encounter.
@@ -1669,9 +1987,13 @@ Finally, beat the leader, [#248 Black Dragon]({{ "/rivals/247.html" | relative_u
 
 ### 165. Beat [#307 Comeback King]({{ "/rivals/306.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 166. Clear [TRUE RIDE]({{ "/teams/37.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1687,6 +2009,8 @@ Finally, beat the leader, [#255 Guts and Glory]({{ "/rivals/254.html" | relative
 
 ### 167. Clear [UNLIMITED]({{ "/teams/38.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 First, lose or draw against [#268 Sleepy Head]({{ "/rivals/267.html" | relative_url }}). Then beat them. Beat [#267 Road Ranger]({{ "/rivals/266.html" | relative_url }}), [#266 Big Boy]({{ "/rivals/265.html" | relative_url }}), [#265 Old Geezer]({{ "/rivals/264.html" | relative_url }}) on your first encounter with each. This gives exactly one ordinary member a prior encounter.
@@ -1701,9 +2025,13 @@ Finally, beat the leader, [#262 Seeker]({{ "/rivals/261.html" | relative_url }})
 
 ### 168. Beat [#320 Red Devil]({{ "/rivals/319.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 169. Clear [FANATIC FUTURE]({{ "/teams/39.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1719,6 +2047,8 @@ Finally, beat the leader, [#269 Wangan Willy]({{ "/rivals/268.html" | relative_u
 
 ### 170. Clear [SPEED MASTER]({{ "/teams/40.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 First, lose or draw against [#284 Cover Story]({{ "/rivals/283.html" | relative_url }}). Then beat them. Beat [#283 Man Eater]({{ "/rivals/282.html" | relative_url }}), [#282 Piano Man]({{ "/rivals/281.html" | relative_url }}), [#281 Paranoid Paula]({{ "/rivals/280.html" | relative_url }}), [#280 Sea Breeze]({{ "/rivals/279.html" | relative_url }}) on your first encounter with each. This gives exactly one ordinary member a prior encounter.
@@ -1733,9 +2063,13 @@ Finally, beat the leader, [#276 The King]({{ "/rivals/275.html" | relative_url }
 
 ### 171. Beat [#308 White Knight]({{ "/rivals/307.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 172. Clear [COMMANDER]({{ "/teams/41.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1751,6 +2085,8 @@ Finally, beat the leader, [#285 Strongman]({{ "/rivals/284.html" | relative_url 
 
 ### 173. Clear [DOUBLE MIND]({{ "/teams/42.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 First, lose or draw against [#298 Doubting Thomas]({{ "/rivals/297.html" | relative_url }}). Then beat them. Beat [#297 Angel of Death]({{ "/rivals/296.html" | relative_url }}), [#296 Tailgater]({{ "/rivals/295.html" | relative_url }}), [#295 Hit &amp; Run]({{ "/rivals/294.html" | relative_url }}) on your first encounter with each. This gives exactly one ordinary member a prior encounter.
@@ -1765,9 +2101,13 @@ Finally, beat the leader, [#292 Evil Eye]({{ "/rivals/291.html" | relative_url }
 
 ### 174. Beat [#321 Full Moon Eve]({{ "/rivals/320.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 175. Defeat [#372 Sneaky South]({{ "/rivals/371.html" | relative_url }})
+
+**Car choice — listed model or driving-classification alternative below.** You do not need this run’s boss class for this step.
 
 [Typhoon Rider (#345)]({{ "/rivals/344.html" | relative_url }}) must be on your defeated list. A win carried over with Keep Garage counts.
 
@@ -1781,6 +2121,8 @@ Win the battle before continuing.
 
 ### 176. Beat [#324 ???]({{ "/rivals/323.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 177. Save and choose Keep Garage again
@@ -1792,9 +2134,11 @@ Complete the ending, save and select **Keep Garage** to begin run 3 with the ear
 
 ### 178. Buy or switch to Class A
 
-Return to the garage. Buy a Class A car if you do not already own one. Make it active before heading out. Follow the encounter instructions below to obtain the remaining team alternatives.
+Return to the garage. Buy a Class A car if you do not already own one. You may use any class for the team steps, but select Class A before each named early boss selection. Follow the encounter instructions below to obtain the remaining team alternatives.
 
 ### 179. Clear [ROLLING GUY]({{ "/teams/00.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 Beat [#006 Rolling Boy No. 6]({{ "/rivals/005.html" | relative_url }}), [#005 Rolling Boy No. 5]({{ "/rivals/004.html" | relative_url }}), [#004 Rolling Boy No. 4]({{ "/rivals/003.html" | relative_url }}), [#003 Rolling Boy No. 3]({{ "/rivals/002.html" | relative_url }}), [#002 Rolling Boy No. 2]({{ "/rivals/001.html" | relative_url }}).
 
@@ -1802,11 +2146,15 @@ Finally, beat the leader, [#001 Rolling Boy No. 1]({{ "/rivals/000.html" | relat
 
 ### 180. Clear [LITTLE GANG]({{ "/teams/01.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 Beat [#012 Lazy Bones]({{ "/rivals/011.html" | relative_url }}), [#011 Comeback Kid]({{ "/rivals/010.html" | relative_url }}), [#010 The Snake]({{ "/rivals/009.html" | relative_url }}), [#009 Funny Bone]({{ "/rivals/008.html" | relative_url }}), [#008 Can Man]({{ "/rivals/007.html" | relative_url }}).
 
 Finally, beat the leader, [#007 Joy Rider]({{ "/rivals/006.html" | relative_url }}).
 
 ### 181. Clear [KNIFE &amp; FORKS]({{ "/teams/02.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1822,6 +2170,8 @@ Finally, beat the leader, [#013 Mr. Full Course]({{ "/rivals/012.html" | relativ
 
 ### 182. Clear [SS LIMITED]({{ "/teams/03.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 For each of [#027 Quick Start]({{ "/rivals/026.html" | relative_url }}), [#026 Loco Brain]({{ "/rivals/025.html" | relative_url }}), [#025 Speed Demon]({{ "/rivals/024.html" | relative_url }}), [#024 Car Killa]({{ "/rivals/023.html" | relative_url }}), **lose or draw first, then beat that member**. Repeat this for every named member before moving on.
@@ -1836,9 +2186,13 @@ Finally, beat the leader, [#020 Speed Freak]({{ "/rivals/019.html" | relative_ur
 
 ### 183. Beat [#301 Lucifer]({{ "/rivals/300.html" | relative_url }})
 
+**Car class — use A for this boss selection.** Select it before heading out for the boss and keep it active through the battle. You may use other classes between these boss steps, subject to individual rival requirements.
+
 Return to the garage and make your **Class A** car active before heading out. Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 184. Clear [BLACK KNIGHTS]({{ "/teams/04.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1854,6 +2208,8 @@ Finally, beat the leader, [#028 The Dragon]({{ "/rivals/027.html" | relative_url
 
 ### 185. Clear [FINE DRIVE]({{ "/teams/05.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 For each of [#042 My Way]({{ "/rivals/041.html" | relative_url }}), [#041 Newbie]({{ "/rivals/040.html" | relative_url }}), [#040 FR Freak]({{ "/rivals/039.html" | relative_url }}), [#039 2000cc]({{ "/rivals/038.html" | relative_url }}), **lose or draw first, then beat that member**. Repeat this for every named member before moving on.
@@ -1868,11 +2224,15 @@ Finally, beat the leader, [#035 Mr. Control]({{ "/rivals/034.html" | relative_ur
 
 ### 186. Clear [CURVING EDGE]({{ "/teams/06.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 Beat [#048 Low Joe]({{ "/rivals/047.html" | relative_url }}), [#047 Mad Mary]({{ "/rivals/046.html" | relative_url }}), [#046 Professor Getts]({{ "/rivals/045.html" | relative_url }}), [#045 Blue Flash]({{ "/rivals/044.html" | relative_url }}), [#044 No Slip]({{ "/rivals/043.html" | relative_url }}).
 
 Finally, beat the leader, [#043 Expressway Prince]({{ "/rivals/042.html" | relative_url }}).
 
 ### 187. Clear [GALAXY RACERS]({{ "/teams/07.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 Beat [#054 Surfer Chick]({{ "/rivals/053.html" | relative_url }}), [#053 Street Bunny]({{ "/rivals/052.html" | relative_url }}), [#052 Tiger Tread]({{ "/rivals/051.html" | relative_url }}), [#051 Nasty]({{ "/rivals/050.html" | relative_url }}), [#050 Arrow]({{ "/rivals/049.html" | relative_url }}).
 
@@ -1880,9 +2240,13 @@ Finally, beat the leader, [#049 Nice Guy]({{ "/rivals/048.html" | relative_url }
 
 ### 188. Beat [#311 Steel Heart]({{ "/rivals/310.html" | relative_url }})
 
+**Car class — use A for this boss selection.** Select it before heading out for the boss and keep it active through the battle. You may use other classes between these boss steps, subject to individual rival requirements.
+
 Return to the garage and make your **Class A** car active before heading out. Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 189. Clear [MAX RACING]({{ "/teams/08.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1898,11 +2262,15 @@ Finally, beat the leader, [#055 Speed Demon]({{ "/rivals/054.html" | relative_ur
 
 ### 190. Clear [ELEGANT WILD]({{ "/teams/09.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 Beat [#068 Mellow Yellow]({{ "/rivals/067.html" | relative_url }}), [#067 Fashion Queen]({{ "/rivals/066.html" | relative_url }}), [#066 Ladies Man]({{ "/rivals/065.html" | relative_url }}), [#065 Mr. Cool]({{ "/rivals/064.html" | relative_url }}), [#064 Tune Freak]({{ "/rivals/063.html" | relative_url }}).
 
 Finally, beat the leader, [#063 Red Racer]({{ "/rivals/062.html" | relative_url }}).
 
 ### 191. Clear [DEPARTURES]({{ "/teams/10.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1918,6 +2286,8 @@ Finally, beat the leader, [#069 Capt. Sam]({{ "/rivals/068.html" | relative_url 
 
 ### 192. Clear [TWISTER]({{ "/teams/11.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 For each of [#082 Down &amp; Out]({{ "/rivals/081.html" | relative_url }}), [#081 Rich Rick]({{ "/rivals/080.html" | relative_url }}), [#080 Shooting Star]({{ "/rivals/079.html" | relative_url }}), [#079 Groucho]({{ "/rivals/078.html" | relative_url }}), **lose or draw first, then beat that member**. Repeat this for every named member before moving on.
@@ -1932,17 +2302,23 @@ Finally, beat the leader, [#076 The Hellion]({{ "/rivals/075.html" | relative_ur
 
 ### 193. Clear [Diamond Image]({{ "/teams/12.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 Beat [#088 Aero Angel]({{ "/rivals/087.html" | relative_url }}), [#087 Radar Racer]({{ "/rivals/086.html" | relative_url }}), [#086 Rhythm Freak]({{ "/rivals/085.html" | relative_url }}), [#085 Tornedo]({{ "/rivals/084.html" | relative_url }}), [#084 Charge Man]({{ "/rivals/083.html" | relative_url }}).
 
 Finally, beat the leader, [#083 Savage Steve]({{ "/rivals/082.html" | relative_url }}).
 
 ### 194. Clear [RHYTHM BOX]({{ "/teams/13.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 Beat [#094 The Dealer]({{ "/rivals/093.html" | relative_url }}), [#093 Pink Groove]({{ "/rivals/092.html" | relative_url }}), [#092 Night Man]({{ "/rivals/091.html" | relative_url }}), [#091 Mozart Man]({{ "/rivals/090.html" | relative_url }}), [#090 Jazzman]({{ "/rivals/089.html" | relative_url }}).
 
 Finally, beat the leader, [#089 Hip Hop Junky]({{ "/rivals/088.html" | relative_url }}).
 
 ### 195. Clear [WIND STARS]({{ "/teams/14.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1958,6 +2334,8 @@ Finally, beat the leader, [#095 Requiem]({{ "/rivals/094.html" | relative_url }}
 
 ### 196. Clear [Harmonize]({{ "/teams/15.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 For each of [#109 Dreamer]({{ "/rivals/108.html" | relative_url }}), [#108 Corner Master]({{ "/rivals/107.html" | relative_url }}), [#107 Spellbinder Steve]({{ "/rivals/106.html" | relative_url }}), [#106 Aero Star]({{ "/rivals/105.html" | relative_url }}), **lose or draw first, then beat that member**. Repeat this for every named member before moving on.
@@ -1972,15 +2350,21 @@ Finally, beat the leader, [#103 Diamond Dale]({{ "/rivals/102.html" | relative_u
 
 ### 197. Beat [#304 Mystic Racer]({{ "/rivals/303.html" | relative_url }})
 
+**Car class — use A for this boss selection.** Select it before heading out for the boss and keep it active through the battle. You may use other classes between these boss steps, subject to individual rival requirements.
+
 Return to the garage and make your **Class A** car active before heading out. Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 198. Clear [Super Speed Wagon]({{ "/teams/16.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 Beat [#115 The Wiz]({{ "/rivals/114.html" | relative_url }}), [#114 Hard Shock]({{ "/rivals/113.html" | relative_url }}), [#113 Light Rider]({{ "/rivals/112.html" | relative_url }}), [#112 Bumbler]({{ "/rivals/111.html" | relative_url }}), [#111 Grip Freak]({{ "/rivals/110.html" | relative_url }}).
 
 Finally, beat the leader, [#110 Revolution]({{ "/rivals/109.html" | relative_url }}).
 
 ### 199. Clear [ANOTHER STAR]({{ "/teams/17.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -1996,6 +2380,8 @@ Finally, beat the leader, [#116 The Natural]({{ "/rivals/115.html" | relative_ur
 
 ### 200. Clear [R.GANGS]({{ "/teams/18.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 For each of [#129 Osaka Kid]({{ "/rivals/128.html" | relative_url }}), [#128 Rev Freak]({{ "/rivals/127.html" | relative_url }}), [#127 Lead Foot]({{ "/rivals/126.html" | relative_url }}), [#126 Hot Head]({{ "/rivals/125.html" | relative_url }}), **lose or draw first, then beat that member**. Repeat this for every named member before moving on.
@@ -2010,15 +2396,21 @@ Finally, beat the leader, [#123 King James]({{ "/rivals/122.html" | relative_url
 
 ### 201. Clear [CUPID ARROWS]({{ "/teams/19.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 Beat [#135 Heartbreak Kid]({{ "/rivals/134.html" | relative_url }}), [#134 Tokyo Tami]({{ "/rivals/133.html" | relative_url }}), [#133 Marathon Mary]({{ "/rivals/132.html" | relative_url }}), [#132 Moonlight Kid]({{ "/rivals/131.html" | relative_url }}), [#131 White Rider]({{ "/rivals/130.html" | relative_url }}).
 
 Finally, beat the leader, [#130 Cool Cat]({{ "/rivals/129.html" | relative_url }}).
 
 ### 202. Beat [#314 Phantom Racer]({{ "/rivals/313.html" | relative_url }})
 
+**Car class — use A for this boss selection.** Select it before heading out for the boss and keep it active through the battle. You may use other classes between these boss steps, subject to individual rival requirements.
+
 Return to the garage and make your **Class A** car active before heading out. Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 203. Clear [TOKIO JUNGLE]({{ "/teams/20.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -2034,6 +2426,8 @@ Finally, beat the leader, [#136 Danger Freak]({{ "/rivals/135.html" | relative_u
 
 ### 204. Clear [TR RACING]({{ "/teams/21.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 For each of [#149 Tokyo Kid]({{ "/rivals/148.html" | relative_url }}), [#148 Wipeout Williams]({{ "/rivals/147.html" | relative_url }}), [#147 Pit Master]({{ "/rivals/146.html" | relative_url }}), [#146 The Geezer]({{ "/rivals/145.html" | relative_url }}), **lose or draw first, then beat that member**. Repeat this for every named member before moving on.
@@ -2047,6 +2441,8 @@ Finally, beat the leader, [#143 Dark Racer]({{ "/rivals/142.html" | relative_url
 **Save checkpoint** — After beating the special member and leader, return to the garage and save the successful result before starting the next team.
 
 ### 205. Clear [TOP LEVEL]({{ "/teams/22.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -2062,6 +2458,8 @@ Finally, beat the leader, [#150 Rally King]({{ "/rivals/149.html" | relative_url
 
 ### 206. Clear [FREE WAY]({{ "/teams/23.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 For each of [#165 Max Credit]({{ "/rivals/164.html" | relative_url }}), [#164 Accelerator Al]({{ "/rivals/163.html" | relative_url }}), [#163 Rocky]({{ "/rivals/162.html" | relative_url }}), [#162 Dirty Dennis]({{ "/rivals/161.html" | relative_url }}), [#161 Roadrunner]({{ "/rivals/160.html" | relative_url }}), **lose or draw first, then beat that member**. Repeat this for every named member before moving on.
@@ -2075,6 +2473,8 @@ Finally, beat the leader, [#157 Master Racer]({{ "/rivals/156.html" | relative_u
 **Save checkpoint** — After beating the special member and leader, return to the garage and save the successful result before starting the next team.
 
 ### 207. Clear [RATT]({{ "/teams/24.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -2090,6 +2490,8 @@ Finally, beat the leader, [#166 Farm Boy]({{ "/rivals/165.html" | relative_url }
 
 ### 208. Clear [GESELLSCHAFT]({{ "/teams/25.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 For each of [#177 Rage Racer]({{ "/rivals/176.html" | relative_url }}), [#176 The Optimizer]({{ "/rivals/175.html" | relative_url }}), **lose or draw first, then beat that member**. Repeat this for every named member before moving on.
@@ -2104,13 +2506,19 @@ Finally, beat the leader, [#172 Time Miser]({{ "/rivals/171.html" | relative_url
 
 ### 209. Beat [#316 Happy Pirate]({{ "/rivals/315.html" | relative_url }})
 
+**Car class — use A for this boss selection.** Select it before heading out for the boss and keep it active through the battle. You may use other classes between these boss steps, subject to individual rival requirements.
+
 Return to the garage and make your **Class A** car active before heading out. Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 210. Beat [#323 White Phantom]({{ "/rivals/322.html" | relative_url }})
 
+**Car class — use A for this boss selection.** Select it before heading out for the boss and keep it active through the battle. You may use other classes between these boss steps, subject to individual rival requirements.
+
 Return to the garage and make your **Class A** car active before heading out. Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 211. Clear [Queen's Paradise]({{ "/teams/26.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -2126,6 +2534,8 @@ Finally, beat the leader, [#178 Cruiser Ken]({{ "/rivals/177.html" | relative_ur
 
 ### 212. Clear [RINGS]({{ "/teams/27.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 For each of [#192 Mumbler]({{ "/rivals/191.html" | relative_url }}), [#191 Road Rage]({{ "/rivals/190.html" | relative_url }}), [#190 Race Addict]({{ "/rivals/189.html" | relative_url }}), [#189 The Brat]({{ "/rivals/188.html" | relative_url }}), **lose or draw first, then beat that member**. Repeat this for every named member before moving on.
@@ -2140,9 +2550,13 @@ Finally, beat the leader, [#185 Ghost Rider]({{ "/rivals/184.html" | relative_ur
 
 ### 213. Beat [#305 Midnight Rose]({{ "/rivals/304.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 214. Clear [CATZ]({{ "/teams/28.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -2158,6 +2572,8 @@ Finally, beat the leader, [#193 Red Avenger]({{ "/rivals/192.html" | relative_ur
 
 ### 215. Clear [The Road of Justice]({{ "/teams/29.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 For each of [#206 School Girl]({{ "/rivals/205.html" | relative_url }}), [#205 Joe Cool]({{ "/rivals/204.html" | relative_url }}), [#204 Blue Thunder]({{ "/rivals/203.html" | relative_url }}), [#203 Mean Machine]({{ "/rivals/202.html" | relative_url }}), **lose or draw first, then beat that member**. Repeat this for every named member before moving on.
@@ -2172,15 +2588,21 @@ Finally, beat the leader, [#200 Eavesdropper Ed]({{ "/rivals/199.html" | relativ
 
 ### 216. Beat [#317 Hurricane Hugh]({{ "/rivals/316.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 217. Clear [EXPLOSION]({{ "/teams/30.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 Beat [#212 The Dancer]({{ "/rivals/211.html" | relative_url }}), [#211 Blue Phoenix]({{ "/rivals/210.html" | relative_url }}), [#210 Silent Sachs]({{ "/rivals/209.html" | relative_url }}), [#209 Nowhere Man]({{ "/rivals/208.html" | relative_url }}), [#208 Tune Man]({{ "/rivals/207.html" | relative_url }}).
 
 Finally, beat the leader, [#207 Whirlwind]({{ "/rivals/206.html" | relative_url }}).
 
 ### 218. Clear [HIGHWAY OUTLAW]({{ "/teams/31.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -2196,9 +2618,13 @@ Finally, beat the leader, [#213 Fun Freak]({{ "/rivals/212.html" | relative_url 
 
 ### 219. Beat [#306 Pressure Cooker]({{ "/rivals/305.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 220. Clear [DRY CRUISE]({{ "/teams/32.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -2214,6 +2640,8 @@ Finally, beat the leader, [#220 Rain Master]({{ "/rivals/219.html" | relative_ur
 
 ### 221. Clear [E.R.O.]({{ "/teams/33.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 For each of [#233 Jeckyl &amp; Hyde]({{ "/rivals/232.html" | relative_url }}), [#232 Nomad Nick]({{ "/rivals/231.html" | relative_url }}), [#231 Song Man]({{ "/rivals/230.html" | relative_url }}), [#230 Car Crazy]({{ "/rivals/229.html" | relative_url }}), **lose or draw first, then beat that member**. Repeat this for every named member before moving on.
@@ -2228,9 +2656,13 @@ Finally, beat the leader, [#227 The Enforcer]({{ "/rivals/226.html" | relative_u
 
 ### 222. Beat [#318 Road Rebel]({{ "/rivals/317.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 223. Clear [TEAM ALPHA]({{ "/teams/34.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -2246,9 +2678,13 @@ Finally, beat the leader, [#234 Wild Wolf]({{ "/rivals/233.html" | relative_url 
 
 ### 224. Beat [#319 Mod Man]({{ "/rivals/318.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 225. Clear [RR]({{ "/teams/35.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -2264,6 +2700,8 @@ Finally, beat the leader, [#240 Road Prince]({{ "/rivals/239.html" | relative_ur
 
 ### 226. Clear [THUNDER DRAGOON]({{ "/teams/36.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 For each of [#254 Blue Dragon]({{ "/rivals/253.html" | relative_url }}), [#253 Gold Dragon]({{ "/rivals/252.html" | relative_url }}), [#252 Green Dragon]({{ "/rivals/251.html" | relative_url }}), [#251 Red Dragon]({{ "/rivals/250.html" | relative_url }}), **lose or draw first, then beat that member**. Repeat this for every named member before moving on.
@@ -2278,9 +2716,13 @@ Finally, beat the leader, [#248 Black Dragon]({{ "/rivals/247.html" | relative_u
 
 ### 227. Beat [#307 Comeback King]({{ "/rivals/306.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 228. Clear [TRUE RIDE]({{ "/teams/37.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -2296,6 +2738,8 @@ Finally, beat the leader, [#255 Guts and Glory]({{ "/rivals/254.html" | relative
 
 ### 229. Clear [UNLIMITED]({{ "/teams/38.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 For each of [#268 Sleepy Head]({{ "/rivals/267.html" | relative_url }}), [#267 Road Ranger]({{ "/rivals/266.html" | relative_url }}), [#266 Big Boy]({{ "/rivals/265.html" | relative_url }}), [#265 Old Geezer]({{ "/rivals/264.html" | relative_url }}), **lose or draw first, then beat that member**. Repeat this for every named member before moving on.
@@ -2310,9 +2754,13 @@ Finally, beat the leader, [#262 Seeker]({{ "/rivals/261.html" | relative_url }})
 
 ### 230. Beat [#320 Red Devil]({{ "/rivals/319.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 231. Clear [FANATIC FUTURE]({{ "/teams/39.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -2328,6 +2776,8 @@ Finally, beat the leader, [#269 Wangan Willy]({{ "/rivals/268.html" | relative_u
 
 ### 232. Clear [SPEED MASTER]({{ "/teams/40.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 For each of [#284 Cover Story]({{ "/rivals/283.html" | relative_url }}), [#283 Man Eater]({{ "/rivals/282.html" | relative_url }}), [#282 Piano Man]({{ "/rivals/281.html" | relative_url }}), [#281 Paranoid Paula]({{ "/rivals/280.html" | relative_url }}), [#280 Sea Breeze]({{ "/rivals/279.html" | relative_url }}), **lose or draw first, then beat that member**. Repeat this for every named member before moving on.
@@ -2342,9 +2792,13 @@ Finally, beat the leader, [#276 The King]({{ "/rivals/275.html" | relative_url }
 
 ### 233. Beat [#308 White Knight]({{ "/rivals/307.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 234. Clear [COMMANDER]({{ "/teams/41.html" | relative_url }})
+
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
 
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
@@ -2360,6 +2814,8 @@ Finally, beat the leader, [#285 Strongman]({{ "/rivals/284.html" | relative_url 
 
 ### 235. Clear [DOUBLE MIND]({{ "/teams/42.html" | relative_url }})
 
+**Car class — any A, B or C.** The team step does not require the run’s boss class. In run 1, keeping the same car follows the mileage plan above.
+
 **Save before this team.** Return to the garage and make a manual save before racing any of the ordinary members below. Keep that save until the required special member is defeated.
 
 For each of [#298 Doubting Thomas]({{ "/rivals/297.html" | relative_url }}), [#297 Angel of Death]({{ "/rivals/296.html" | relative_url }}), [#296 Tailgater]({{ "/rivals/295.html" | relative_url }}), [#295 Hit &amp; Run]({{ "/rivals/294.html" | relative_url }}), **lose or draw first, then beat that member**. Repeat this for every named member before moving on.
@@ -2374,6 +2830,8 @@ Finally, beat the leader, [#292 Evil Eye]({{ "/rivals/291.html" | relative_url }
 
 ### 236. Beat [#321 Full Moon Eve]({{ "/rivals/320.html" | relative_url }})
 
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
+
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
 ### 237. Check the rival list before the ending
@@ -2381,6 +2839,8 @@ Make a manual save before the outing so you can reload if the wrong boss is enco
 Check that every rival from the previous steps is recorded as defeated, including Wanderers. A missing victory must be obtained in the stage where that rival is available. The route cannot promise recovery of a missed early rival after White Phantom without another Keep Garage restart.
 
 ### 238. Beat [#324 ???]({{ "/rivals/323.html" | relative_url }})
+
+**Car class — any A, B or C.** This advanced or final boss does not have a class-specific alternative. In run 1, keep the high-mileage car active if still preparing for Rainy Day.
 
 Make a manual save before the outing so you can reload if the wrong boss is encountered or the battle goes wrong. Find and defeat this boss, then return to the garage and save the victory before continuing.
 
