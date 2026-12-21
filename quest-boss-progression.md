@@ -74,6 +74,16 @@ For groups 9 and 10, the recovered selector opens the early group-leader selecti
 
 The group 11 zone-boss selection requires the group 9 and 10 zone bosses to be defeated and at least 21 team-leader defeats across groups 9–11. After a zone boss in each of groups 9, 10 and 11 has been defeated and the total reaches 26 team leaders, the first stage-boss selection can become eligible: [Purple Comet]({{ "/rivals/321.html" | relative_url }}) or [White Phantom]({{ "/rivals/322.html" | relative_url }}). These are group gates; they do not require defeating every listed variant in a single Quest period.
 
+### Choosing the stage-ending boss
+
+“First stage boss” means Purple Comet (#322) or White Phantom (#323). Defeating either advances Quest to its second stage.
+
+Once you qualify, the game chooses one while preparing the rival lineup for an outing. If neither has a recorded encounter, your current car selects White Phantom for Class A or Purple Comet for Class B or C. Your starting car does not lock the choice. Selection does not guarantee immediate placement on the road.
+
+Selection alone is not a permanent lock. Before an encounter is recorded, changing class and starting another outing can change the selection. A loss or draw can record an encounter, after which the game prefers that undefeated boss despite a class change. Only encounters with these two candidates affect this choice.
+
+Starting or cancelling a challenge without a result has not been verified as safe. Do not assume a loss is the earliest point at which the choice can become fixed.
+
 ## After the first stage boss
 
 For groups 9, 10, 12 and 13, the recovered selector requires two team-leader defeats in the group for its advanced group leader; its zone boss requires four team-leader defeats and the group-leader win. Group 11’s advanced zone boss requires a team-leader defeat in that group. After the five advanced zone groups have each been completed, the selector can admit the final rival, [???]({{ "/rivals/323.html" | relative_url }}).
