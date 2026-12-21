@@ -1,5 +1,11 @@
 # Catalogue verification status
 
+## Quest challenge guide, 21 December 2026
+
+All 372 profiles use in-game numbers 001–372. File names and image paths retain source IDs for compatibility. The guide covers 298 team rivals, 26 bosses and 48 Wanderers. The US rival inventory and boss selector evidence distinguish appearance from challenge response. Of 32 Wanderers with a classification check, eight already need a matching car to appear. The other 24 list the driving targets for a player challenge with another car. The rival-initiated check still requires a matching car. Selection, timing and actual encounters remain unverified across the full roster.
+
+## Earlier checks
+
 The site uses native port captures. Historical original-game comparisons below describe local verification evidence. Emulator captures and their page embeds have been removed.
 
 Checked 17 November 2026 against the files in this repository. Counts establish
